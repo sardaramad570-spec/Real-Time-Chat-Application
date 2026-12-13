@@ -1,6 +1,6 @@
 # Real-Time-Chat-Application
 
-Academic project for a **Real-Time Chat Application** developed by **Team 9**, including a SQL Server database script (`team9.sql`) and a Windows Forms screens file (`TEAM_09(screens).rtf`).
+Academic project for a **Real-Time Chat Application** developed by **Team 9**, including a SQL Server database script (`team9.sql`) and a Windows Forms screens file (`TEAM_09(screens).zip`).
 
 ## Technologies Used
 
@@ -71,7 +71,7 @@ The script creates `ChatAppDB` with **9 tables**, each populated with 20 sample 
 #text
 .
 - team9_3.sql            # SQL Server schema, sample records, database objects, and test queries
-- TEAM_09(screens).rtf   # Windows Forms (screens) document for Team 9
+- TEAM_09(screens).zip   # Windows Forms (screens) document for Team 9
 
 ## How to Run
 
@@ -79,4 +79,4 @@ The script creates `ChatAppDB` with **9 tables**, each populated with 20 sample 
 * Open `team9_3.sql` in a query window.
 * Run the script on a fresh database environment (`CREATE DATABASE ChatAppDB` is at the top, so do not run it blindly if `ChatAppDB` already exists).
 * Review the output of the built-in test queries at the bottom of the script (some test calls intentionally trigger validation errors).
-* Open `TEAM_09(screens).rtf` in Word or a compatible viewer to inspect the Windows Forms screens document.
+* Open `TEAM_09(screens).zip` in Word or a compatible viewer to inspect the Windows Forms screens document.
